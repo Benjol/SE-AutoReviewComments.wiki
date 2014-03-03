@@ -51,4 +51,4 @@
 
     Note: If you're using a 64bit CPU, you need to tell ant:
 
-        and -Darch=64
+        ant -Darch=64
