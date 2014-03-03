@@ -37,4 +37,4 @@
 
 3. Start the build process by issuing `ant` in the SE-AutoReviewComment folder.
 
-    ![](images/building-git-ant.png)
+    ![](images/building-ant.png)
