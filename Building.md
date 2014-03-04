@@ -28,7 +28,7 @@
 2. Clone the SE-AutoReviewComments git repository, using `git clone https://github.com/Benjol/SE-AutoReviewComments.git`.  
     [Screenshot](images/building-git-clone.png)
 
-3. Start the build process by issuing `ant` in the SE-AutoReviewComments folder.  
+3. Start the build process by issuing `ant` in the SE-AutoReviewComments folder (NOTE: this may not succeed if you did not go through with the 'reboot' step requested by the winant install).  
     [Screenshot](images/building-ant.png)
 
 ## Linux (Debian)
