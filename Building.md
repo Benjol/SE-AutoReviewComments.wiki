@@ -1,37 +1,39 @@
-# Building SE-AutoReviewComments
+# Install the necessary build tools
+
+AutoReviewComments is assembled from sources and made into ready to use userscripts and extensions using the Apache Ant build system. The main tool `ant` and some additional contributed libraries in `ant-contrib` are required to build the extension from source.
+
 ## Windows
-### Installing the JDK
-1. Download a copy of latest [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) from Oracle and install it.  
-    [Screenshot](images/building-download-jdk.png)
 
-    To do so, you need to accept the license agreement. Then you can download the file appropriate for your platform and run it.  
-    [Screenshot](images/building-download-jdk-platform.png)
+1. Install the JDK
 
-### Installing Ant 
-1. Download [winant](https://code.google.com/p/winant/) and install it.  
-    [Screenshot](images/building-download-winant.png)
+    Download a copy of latest [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) from Oracle and install it. ([screenshot](images/building-download-jdk.png))
 
-2. Make sure that the **Ant-Contrib tasks** are selected for installation.  
-    [Screenshot](images/building-winant-setup-contrib.png)
+    To do so, you need to accept the license agreement. Then you can download the file appropriate for your platform and run it.  ([screenshot](images/building-download-jdk-platform.png))
 
-3. When asked to provide the **Java directory**, provide the path of the JDK installation you performed earlier. In our case, the path of the JDK is `C:\Program Files\Java\jdk1.7.0_51`.  
-    [Screenshot](images/building-winant-setup-jdk.png)
+2. Install Ant
 
-### Installing git
-1. Download [Git for Windows](https://code.google.com/p/msysgit) and install it.  
-    [Screenshot](images/building-download-git.png)
+   Download [winant](https://code.google.com/p/winant/) and install it. ([screenshot](images/building-download-winant.png))
 
-### Building
-1. Open an instance of **Git Bash**.  
-    [Screenshot](images/building-git-bash.png)
+   Make sure that the **Ant-Contrib tasks** are selected for installation. ([screenshot](images/building-winant-setup-contrib.png))
 
-2. Clone the SE-AutoReviewComments git repository, using `git clone https://github.com/Benjol/SE-AutoReviewComments.git`.  
-    [Screenshot](images/building-git-clone.png)
+   When asked to provide the **Java directory**, provide the path of the JDK installation you performed earlier. In our case, the path of the JDK is `C:\Program Files\Java\jdk1.7.0_51`. ([screenshot](images/building-winant-setup-jdk.png))
 
-3. Start the build process by issuing `ant` in the SE-AutoReviewComments folder (NOTE: this may not succeed if you did not go through with the 'reboot' step requested by the winant install).  
-    [Screenshot](images/building-ant.png)
+3. Install git
+
+   Download [Git for Windows](https://code.google.com/p/msysgit) and install it. ([screenshot](images/building-download-git.png))
+
+## Linux (Arch)
+
+1. Install ant from core.
+
+    pacman -Sy apache-ant
+
+2. Install ant-contrib using your favorite [AUR helper](https://wiki.archlinux.org/index.php/AUR_Helpers) or directly from [this package](https://aur.archlinux.org/packages/apache-ant-contrib/).
+
+    yaourt -Sy apache-ant-contrib
 
 ## Linux (Debian)
+
 1. Install all required dependencies to download and build SE-AutoReviewComments.
 
         sudo apt-get install ant ant-contrib git openjdk-7-jdk
@@ -40,15 +42,35 @@
  
         sudo ln -s /usr/share/java/ant-contrib.jar /usr/share/ant/lib/ant-contrib.jar
 
-3. Grab a copy of the git repository.
+## Mac OS X
 
-        git clone https://github.com/Benjol/SE-AutoReviewComments.git
+1. Install [Homebrew](http://brew.sh/) if you haven't already.
 
-4. Build SE-AutoReviewComments using ant.
+2. Install Apache Ant from the standard formula.
 
-        cd SE-AutoReviewComments
-        ant
+    brew install apache-ant
 
-    Note: If you're using a 64bit CPU, you need to tell ant:
+3. Install ant-contrib using [this (unofficial) package](https://github.com/teras/homebrew-teras/blob/ant-contrib/Library/Formula/ant-contrib.rb).
 
-        ant -Darch=64
+   brew install https://github.com/teras/homebrew-teras/raw/ant-contrib/Library/Formula/ant-contrib.rb
+
+# Building SE-AutoReviewComments
+
+## Windows
+
+1. Open an instance of **Git Bash**.  ([screenshot](images/building-git-bash.png))
+
+2. Clone the SE-AutoReviewComments git repository, using `git clone https://github.com/Benjol/SE-AutoReviewComments.git`. Substitute the URL of your clone if you have forked it on Github (recommended).  ([screenshot](images/building-git-clone.png))
+
+3. Start the build process by issuing `./build.sh` in the SE-AutoReviewComments folder (NOTE: this may not succeed if you did not go through with the 'reboot' step requested by the winant install). ([screenshot](images/building-ant.png))
+
+## Linux (all) and Mac OS X
+
+1. Grab a copy of the git repository. Substitute the URL of your clone if you have forked it on Github (recommended).
+
+    git clone https://github.com/Benjol/SE-AutoReviewComments.git
+
+1. Build SE-AutoReviewComments using the provided script.
+
+    cd SE-AutoReviewComments
+    ./build.sh
