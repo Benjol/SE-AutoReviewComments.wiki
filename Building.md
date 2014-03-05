@@ -26,11 +26,11 @@ AutoReviewComments is assembled from sources and made into ready to use userscri
 
 1. Install ant from core.
 
-    pacman -Sy apache-ant
+        pacman -Sy apache-ant
 
 2. Install ant-contrib using your favorite [AUR helper](https://wiki.archlinux.org/index.php/AUR_Helpers) or directly from [this package](https://aur.archlinux.org/packages/apache-ant-contrib/).
 
-    yaourt -Sy apache-ant-contrib
+        yaourt -Sy apache-ant-contrib
 
 ## Linux (Debian)
 
@@ -48,11 +48,11 @@ AutoReviewComments is assembled from sources and made into ready to use userscri
 
 2. Install Apache Ant from the standard formula.
 
-    brew install apache-ant
+        brew install apache-ant
 
 3. Install ant-contrib using [this (unofficial) package](https://github.com/teras/homebrew-teras/blob/ant-contrib/Library/Formula/ant-contrib.rb).
 
-   brew install https://github.com/teras/homebrew-teras/raw/ant-contrib/Library/Formula/ant-contrib.rb
+        brew install https://github.com/teras/homebrew-teras/raw/ant-contrib/Library/Formula/ant-contrib.rb
 
 # Building SE-AutoReviewComments
 
@@ -68,9 +68,9 @@ AutoReviewComments is assembled from sources and made into ready to use userscri
 
 1. Grab a copy of the git repository. Substitute the URL of your clone if you have forked it on Github (recommended).
 
-    git clone https://github.com/Benjol/SE-AutoReviewComments.git
+        git clone https://github.com/Benjol/SE-AutoReviewComments.git
 
 1. Build SE-AutoReviewComments using the provided script.
 
-    cd SE-AutoReviewComments
-    ./build.sh
+        cd SE-AutoReviewComments
+        ./build.sh
