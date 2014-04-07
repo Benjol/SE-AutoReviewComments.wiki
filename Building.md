@@ -36,7 +36,7 @@ AutoReviewComments is assembled from sources and made into ready to use userscri
 
 1. Install all required dependencies to download and build SE-AutoReviewComments.
 
-        sudo apt-get install ant ant-contrib git openjdk-7-jdk
+        sudo apt-get install ant ant-contrib git openjdk-7-jdk python2.7
 
 2. To make sure that ant can find the ant-contrib tasks, create a symlink into the `lib` folder of the ant installation:
  
