@@ -22,7 +22,7 @@ AutoReviewComments is assembled from sources and made into ready to use userscri
 
    Download [Git for Windows](https://code.google.com/p/msysgit) and install it. ([screenshot](images/building-download-git.png))
 
-4. Instal Python
+4. Install Python
 
    Download [ActiveState ActivePython 2.7.x](http://www.activestate.com/activepython/downloads) and install it.
 
